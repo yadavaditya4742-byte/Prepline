@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-11-29T10:13:21.552Z",
+ "fetchedAt": "2026-11-30T10:43:25.382Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -56,16 +56,16 @@
    "productName": "La Costena® Whole Jalapeno Peppers"
   },
   "cilantro": {
-   "size": 249.47560000000001,
-   "price": 1.49,
-   "label": "8.8 oz",
-   "productName": "Kroger® 90 Second Cilantro Lime Rice"
+   "size": 60,
+   "price": 0.99,
+   "label": "1 ct",
+   "productName": "Cilantro"
   },
   "mint": {
-   "size": 368.5435,
-   "price": 6.79,
-   "label": "13 oz",
-   "productName": "Life Savers Wint-O-Green Candy Hard Mints Sharing Size Bag"
+   "size": 1273.743035,
+   "price": 17.99,
+   "label": "44.93 oz",
+   "productName": "Life Savers Wint-O-Green Breath Mint Bulk Hard Candy Party Size Bag"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -74,10 +74,10 @@
    "productName": "Tasty Bite Vegetable Tikka Masala 10oz Creamy vegetable curry"
   },
   "lemon": {
-   "size": 4,
-   "price": 3,
-   "label": "4 ct",
-   "productName": "Kroger® Lemon Trays"
+   "size": 24,
+   "price": 16.99,
+   "label": "24 pk / 12 fl oz",
+   "productName": "Sprite® Lemon-Lime Caffeine Free Soda Cans"
   },
   "lime": {
    "size": 1,
@@ -152,10 +152,10 @@
    "productName": "Cucumber"
   },
   "zucchini": {
-   "size": 453.592,
-   "price": 1.79,
-   "label": "per lb",
-   "productName": "Zucchini"
+   "size": 2296.3095,
+   "price": 6.79,
+   "label": "9 ct / 9 oz",
+   "productName": "Evergreen™ Zucchini & Carrot Frozen Mini Waffles"
   },
   "mushroom": {
    "size": 680.3879999999999,
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 1814.368,
-   "price": 9.99,
-   "label": "4 ct / 16 oz",
-   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
+   "size": 453.592,
+   "price": 3.39,
+   "label": "4 sticks / 16 oz",
+   "productName": "Kroger® Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -573,9 +573,9 @@
   },
   "peanuts": {
    "size": 453.592,
-   "price": 2.69,
+   "price": 2.49,
    "label": "16 oz",
-   "productName": "Kroger® Dry Roasted Lightly Salted Peanuts"
+   "productName": "Kroger® Shelled Salted Roasted Peanuts"
   },
   "cashews": {
    "size": 1814.368,
@@ -587,7 +587,7 @@
    "size": 453.592,
    "price": 7.99,
    "label": "16 oz",
-   "productName": "Simple Truth® Raw Almonds"
+   "productName": "Simple Truth® Sea Salt Roasted Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -608,9 +608,9 @@
    "productName": "St Pierre Sesame Seed Brioche Burger Buns"
   },
   "olive-oil": {
-   "size": 751.1668999999999,
-   "price": 9.79,
-   "label": "25.4 fl oz",
+   "size": 499.79214999999994,
+   "price": 6.99,
+   "label": "16.9 fl oz",
    "productName": "Kroger® Extra Virgin Olive Oil"
   },
   "oil": {
