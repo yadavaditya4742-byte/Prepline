@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-11-30T10:43:25.382Z",
+ "fetchedAt": "2026-12-01T11:31:31.237Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -50,10 +50,10 @@
    "productName": "Fresh Green Serrano Peppers"
   },
   "jalapeno": {
-   "size": 737.087,
+   "size": 453.592,
    "price": 2.19,
-   "label": "26 oz",
-   "productName": "La Costena® Whole Jalapeno Peppers"
+   "label": "per lb",
+   "productName": "Fresh Jalapeno Peppers"
   },
   "cilantro": {
    "size": 60,
@@ -74,10 +74,10 @@
    "productName": "Tasty Bite Vegetable Tikka Masala 10oz Creamy vegetable curry"
   },
   "lemon": {
-   "size": 24,
-   "price": 16.99,
-   "label": "24 pk / 12 fl oz",
-   "productName": "Sprite® Lemon-Lime Caffeine Free Soda Cans"
+   "size": 4,
+   "price": 3,
+   "label": "4 ct",
+   "productName": "Kroger® Lemon Trays"
   },
   "lime": {
    "size": 1,
@@ -188,10 +188,10 @@
    "productName": "Organic Baby Bok Choy"
   },
   "avocado": {
-   "size": 6,
+   "size": 4,
    "price": 3.99,
-   "label": "6 ct",
-   "productName": "Mission Fresh Mini Avocados Bag"
+   "label": "4 ct",
+   "productName": "Kroger® Fresh Hass Avocados Bag"
   },
   "mango": {
    "size": 4,
@@ -266,10 +266,10 @@
    "productName": "Kroger® Fresh Natural Pork Tenderloin"
   },
   "sirloin": {
-   "size": 827.2384099999999,
-   "price": 15,
-   "label": "2 ct / 14.59 oz",
-   "productName": "Kroger® Bacon Wrapped Petite Beef Sirloin Steak"
+   "size": 453.592,
+   "price": 10.49,
+   "label": "per lb",
+   "productName": "Beef Choice Sirloin Tip Steak Thin Cut Family Pack"
   },
   "egg": {
    "size": 12,
@@ -587,7 +587,7 @@
    "size": 453.592,
    "price": 7.99,
    "label": "16 oz",
-   "productName": "Simple Truth® Sea Salt Roasted Almonds"
+   "productName": "Simple Truth® Raw Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -656,10 +656,10 @@
    "productName": "Simple Truth Organic® Ground Coriander"
   },
   "turmeric": {
-   "size": 453.592,
-   "price": 9.49,
-   "label": "per lb",
-   "productName": "Turmeric Root"
+   "size": 57.83298,
+   "price": 3.99,
+   "label": "2.04 oz",
+   "productName": "Simple Truth Organic® Ground Turmeric Shaker"
   },
   "garam-masala": {
    "size": 85.04849999999999,
@@ -749,7 +749,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
+   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -848,10 +848,10 @@
    "productName": "J-Basket Sanuki-Fu Udon Japanese Style Noodles"
   },
   "panko": {
-   "size": 30560.761,
-   "price": 11.99,
-   "label": "44 ct / 24.5 oz",
-   "productName": "Gorton’s Crunchy Breaded Fish Sticks Cut from Real Fish, Crunchy Panko Breadcrumbs, Frozen"
+   "size": 226.796,
+   "price": 2.29,
+   "label": "8 oz",
+   "productName": "Kroger® Japanese Style Panko Bread Crumbs"
   },
   "pinto-beans-can": {
    "size": 439.41724999999997,
@@ -920,9 +920,9 @@
    "productName": "Rosarita Red Enchilada Mild Sauce"
   },
   "bbq-sauce": {
-   "size": 510.291,
-   "price": 2.69,
-   "label": "18 oz",
+   "size": 793.786,
+   "price": 3.79,
+   "label": "28 oz",
    "productName": "Sweet Baby Ray's® BBQ Sauce"
   },
   "chipotle": {
