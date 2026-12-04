@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-03T11:44:35.807Z",
+ "fetchedAt": "2026-12-04T18:06:26.924Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -50,10 +50,10 @@
    "productName": "Fresh Green Serrano Peppers"
   },
   "jalapeno": {
-   "size": 453.592,
-   "price": 2.19,
-   "label": "per lb",
-   "productName": "Fresh Jalapeno Peppers"
+   "size": 793.786,
+   "price": 3.29,
+   "label": "28 oz",
+   "productName": "La Costena® Sliced Jalapeno Peppers"
   },
   "cilantro": {
    "size": 60,
@@ -62,10 +62,10 @@
    "productName": "Cilantro"
   },
   "mint": {
-   "size": 1273.743035,
-   "price": 17.99,
-   "label": "44.93 oz",
-   "productName": "Life Savers Wint-O-Green Breath Mint Bulk Hard Candy Party Size Bag"
+   "size": 368.5435,
+   "price": 6.79,
+   "label": "13 oz",
+   "productName": "Life Savers Wint-O-Green Candy Hard Mints Sharing Size Bag"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -273,21 +273,21 @@
   },
   "egg": {
    "size": 12,
-   "price": 4.89,
+   "price": 6.79,
    "label": "12 ct",
-   "productName": "Eggland's Best Classic Extra Large White Eggs, 12 Count"
+   "productName": "Pete & Gerry's Free Range Organic Large Brown Eggs 12 Ct"
   },
   "paneer": {
    "size": 623.689,
    "price": 7.99,
    "label": "22 oz",
-   "productName": "Private Selection® Indian Inspired Palak Paneer"
+   "productName": "Private Selection® Indian Inspired Palak Paneer Frozen Meal"
   },
   "greek-yogurt": {
    "size": 907.184,
-   "price": 4.29,
+   "price": 6.49,
    "label": "32 oz",
-   "productName": "Kroger® Plain Nonfat Greek Yogurt Tub"
+   "productName": "Chobani® Non-Fat Greek Yogurt Plain 32oz"
   },
   "yogurt": {
    "size": 907.184,
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 453.592,
-   "price": 3.39,
-   "label": "4 sticks / 16 oz",
-   "productName": "Kroger® Salted Butter Sticks"
+   "size": 1814.368,
+   "price": 9.99,
+   "label": "4 ct / 16 oz",
+   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -452,10 +452,10 @@
    "productName": "Kroger® Soft Traditional White Corn Tortillas"
   },
   "masoor-dal": {
-   "size": 453.592,
-   "price": 3.29,
-   "label": "16 oz",
-   "productName": "Kroger® Red Lentils"
+   "size": 680.3879999999999,
+   "price": 3.99,
+   "label": "24 oz",
+   "productName": "Simple Truth® Protein Roasted Red Pepper and Lentil Meatless Soup"
   },
   "chana-dal": {
    "size": 907.184,
@@ -587,7 +587,7 @@
    "size": 907.184,
    "price": 15.29,
    "label": "32 oz",
-   "productName": "Kroger® Roasted Sea Salted Almonds"
+   "productName": "Kroger® Roasted Unsalted Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -666,12 +666,6 @@
    "price": 5.79,
    "label": "3 oz",
    "productName": "Spice Islands Garam Masala Seasoning"
-  },
-  "sambar-powder": {
-   "size": 229.63094999999998,
-   "price": 2.49,
-   "label": "8.1 oz",
-   "productName": "Kroger® Baking Powder"
   },
   "paprika": {
    "size": 49.611625,
@@ -899,7 +893,7 @@
    "size": 433.74735,
    "price": 3.99,
    "label": "15.3 oz",
-   "productName": "Kro Hoisin Sauce"
+   "productName": "Kroger® Hoisin Sauce"
   },
   "harissa": {
    "size": 127.57275,
@@ -917,7 +911,7 @@
    "size": 289.1649,
    "price": 4.39,
    "label": "10.2 oz",
-   "productName": "Simple Truth Organic® Pitted Kalamata Olives with Oregano"
+   "productName": "Simple Truth Organic® Sliced Kalamata Olives with Oregano"
   },
   "enchilada-sauce": {
    "size": 822.1355,
@@ -926,10 +920,10 @@
    "productName": "Rosarita Red Enchilada Mild Sauce"
   },
   "bbq-sauce": {
-   "size": 793.786,
-   "price": 3.79,
-   "label": "28 oz",
-   "productName": "Sweet Baby Ray's® BBQ Sauce"
+   "size": 510.291,
+   "price": 1.99,
+   "label": "18 oz",
+   "productName": "Kraft Original Slow-Simmered BBQ Sauce"
   },
   "chipotle": {
    "size": 198.4465,
