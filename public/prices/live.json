@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-04T18:06:26.924Z",
+ "fetchedAt": "2026-12-05T18:09:49.826Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -50,10 +50,10 @@
    "productName": "Fresh Green Serrano Peppers"
   },
   "jalapeno": {
-   "size": 793.786,
-   "price": 3.29,
-   "label": "28 oz",
-   "productName": "La Costena® Sliced Jalapeno Peppers"
+   "size": 737.087,
+   "price": 1.99,
+   "label": "26 oz",
+   "productName": "La Costena® Whole Jalapeno Peppers"
   },
   "cilantro": {
    "size": 60,
@@ -62,10 +62,10 @@
    "productName": "Cilantro"
   },
   "mint": {
-   "size": 368.5435,
-   "price": 6.79,
-   "label": "13 oz",
-   "productName": "Life Savers Wint-O-Green Candy Hard Mints Sharing Size Bag"
+   "size": 1273.743035,
+   "price": 17.99,
+   "label": "44.93 oz",
+   "productName": "Life Savers Wint-O-Green Breath Mint Bulk Hard Candy Party Size Bag"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -170,9 +170,9 @@
    "productName": "Eggplant"
   },
   "green-beans": {
-   "size": 411.06775,
-   "price": 1,
-   "label": "14.5 oz",
+   "size": 2891.649,
+   "price": 5.99,
+   "label": "102 oz",
    "productName": "Kroger® Cut Green Beans"
   },
   "scallion": {
@@ -695,7 +695,7 @@
    "size": 28.3495,
    "price": 0.5,
    "label": "1 oz",
-   "productName": "ORIGINAL TACO SEASONING - KROGER - 1 OZ"
+   "productName": "Original Taco Seasoning - Kroger - 1 Oz"
   },
   "curry-powder": {
    "size": 170.09699999999998,
@@ -749,7 +749,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
+   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -911,7 +911,7 @@
    "size": 289.1649,
    "price": 4.39,
    "label": "10.2 oz",
-   "productName": "Simple Truth Organic® Sliced Kalamata Olives with Oregano"
+   "productName": "Simple Truth Organic® Pitted Kalamata Olives with Oregano"
   },
   "enchilada-sauce": {
    "size": 822.1355,
