@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-05T18:09:49.826Z",
+ "fetchedAt": "2026-12-06T17:59:13.501Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -62,10 +62,10 @@
    "productName": "Cilantro"
   },
   "mint": {
-   "size": 1273.743035,
-   "price": 17.99,
-   "label": "44.93 oz",
-   "productName": "Life Savers Wint-O-Green Breath Mint Bulk Hard Candy Party Size Bag"
+   "size": 368.5435,
+   "price": 6.79,
+   "label": "13 oz",
+   "productName": "Life Savers Wint-O-Green Candy Hard Mints Sharing Size Bag"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -206,10 +206,10 @@
    "productName": "Heritage Farm® Boneless Skinless Chicken Breasts"
   },
   "chicken-thigh": {
-   "size": 1360.7759999999998,
-   "price": 10.99,
-   "label": "3 lb",
-   "productName": "Kroger® Frozen Raw Boneless Skinless Chicken Thighs"
+   "size": 453.592,
+   "price": 3.99,
+   "label": "per lb",
+   "productName": "Heritage Farm® Boneless Skinless Chicken Thighs"
   },
   "ground-turkey": {
    "size": 1360.7759999999998,
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 1814.368,
-   "price": 9.99,
-   "label": "4 ct / 16 oz",
-   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
+   "size": 453.592,
+   "price": 3.39,
+   "label": "4 sticks / 16 oz",
+   "productName": "Kroger® Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -452,10 +452,10 @@
    "productName": "Kroger® Soft Traditional White Corn Tortillas"
   },
   "masoor-dal": {
-   "size": 680.3879999999999,
-   "price": 3.99,
-   "label": "24 oz",
-   "productName": "Simple Truth® Protein Roasted Red Pepper and Lentil Meatless Soup"
+   "size": 453.592,
+   "price": 3.29,
+   "label": "16 oz",
+   "productName": "Kroger® Red Lentils"
   },
   "chana-dal": {
    "size": 907.184,
@@ -536,10 +536,10 @@
    "productName": "Kroger® Mild Traditional Salsa"
   },
   "peanut-butter": {
-   "size": 1814.368,
-   "price": 6.49,
-   "label": "64 oz",
-   "productName": "Kroger® Peanut Butter Creamy BIG Deal!"
+   "size": 1133.98,
+   "price": 4.99,
+   "label": "40 oz",
+   "productName": "Kroger® Creamy Peanut Butter"
   },
   "tahini": {
    "size": 453.592,
@@ -749,7 +749,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
+   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -893,7 +893,7 @@
    "size": 433.74735,
    "price": 3.99,
    "label": "15.3 oz",
-   "productName": "Kroger® Hoisin Sauce"
+   "productName": "Kro Hoisin Sauce"
   },
   "harissa": {
    "size": 127.57275,
