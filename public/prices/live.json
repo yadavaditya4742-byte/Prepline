@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-07T23:00:18.761Z",
+ "fetchedAt": "2026-12-08T21:28:28.846Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -56,10 +56,10 @@
    "productName": "Fresh Jalapeno Peppers"
   },
   "cilantro": {
-   "size": 60,
-   "price": 0.99,
-   "label": "1 ct",
-   "productName": "Cilantro"
+   "size": 283.495,
+   "price": 3.99,
+   "label": "10 oz",
+   "productName": "Kroger® Medium Cilantro Lime Street Taco Sauce"
   },
   "mint": {
    "size": 368.5435,
@@ -266,10 +266,10 @@
    "productName": "Kroger® Fresh Natural Pork Tenderloin"
   },
   "sirloin": {
-   "size": 453.592,
-   "price": 10.49,
-   "label": "per lb",
-   "productName": "Beef Choice Sirloin Tip Steak Thin Cut Family Pack"
+   "size": 827.2384099999999,
+   "price": 15,
+   "label": "2 ct / 14.59 oz",
+   "productName": "Kroger® Bacon Wrapped Petite Beef Sirloin Steak"
   },
   "egg": {
    "size": 12,
@@ -921,9 +921,9 @@
   },
   "bbq-sauce": {
    "size": 510.291,
-   "price": 2.69,
+   "price": 1.99,
    "label": "18 oz",
-   "productName": "Sweet Baby Ray's® BBQ Sauce"
+   "productName": "Kraft Original Slow-Simmered BBQ Sauce"
   },
   "chipotle": {
    "size": 198.4465,
