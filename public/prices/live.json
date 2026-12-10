@@ -3,13 +3,13 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-08T21:28:28.846Z",
+ "fetchedAt": "2026-12-10T00:12:31.716Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
   "onion": {
    "size": 1360.7759999999998,
-   "price": 3.29,
+   "price": 3.79,
    "label": "3 lb",
    "productName": "Kroger® Yellow Onion 3 lb Bag"
   },
@@ -56,16 +56,16 @@
    "productName": "Fresh Jalapeno Peppers"
   },
   "cilantro": {
-   "size": 283.495,
-   "price": 3.99,
-   "label": "10 oz",
-   "productName": "Kroger® Medium Cilantro Lime Street Taco Sauce"
+   "size": 60,
+   "price": 0.99,
+   "label": "1 ct",
+   "productName": "Cilantro"
   },
   "mint": {
-   "size": 368.5435,
-   "price": 6.79,
-   "label": "13 oz",
-   "productName": "Life Savers Wint-O-Green Candy Hard Mints Sharing Size Bag"
+   "size": 549.9802999999999,
+   "price": 7.99,
+   "label": "19.4 oz",
+   "productName": "Brach's Holiday Soft Peppermint Candy Tub, Individually Wrapped Mints, 19.4 oz, 110 Pieces"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -128,10 +128,10 @@
    "productName": "Kroger® Frozen Cauliflower"
   },
   "broccoli": {
-   "size": 1474.174,
-   "price": 6.29,
-   "label": "52 oz",
-   "productName": "Kroger® Frozen Broccoli Florets BIG DEAL!"
+   "size": 340.19399999999996,
+   "price": 1.59,
+   "label": "12 oz",
+   "productName": "Kroger® Frozen Broccoli Florets"
   },
   "bell-pepper": {
    "size": 130.40769999999998,
@@ -170,9 +170,9 @@
    "productName": "Eggplant"
   },
   "green-beans": {
-   "size": 411.06775,
-   "price": 1,
-   "label": "14.5 oz",
+   "size": 2891.649,
+   "price": 5.99,
+   "label": "102 oz",
    "productName": "Kroger® Cut Green Beans"
   },
   "scallion": {
@@ -218,10 +218,10 @@
    "productName": "Butterball All Natural Fresh Ground Turkey, 93%/7%"
   },
   "ground-chicken": {
-   "size": 623.689,
-   "price": 2.59,
-   "label": "22 oz",
-   "productName": "Pedigree Chopped Ground Dinner Adult Canned Soft Wet Dog Food Chicken"
+   "size": 374.2134,
+   "price": 1.8,
+   "label": "13.2 oz",
+   "productName": "Pedigree Chopped Ground Dinner Adult Canned Soft Wet Dog Food Chicken & Rice"
   },
   "salmon": {
    "size": 453.592,
@@ -303,13 +303,13 @@
   },
   "milk": {
    "size": 3785.41,
-   "price": 3.29,
+   "price": 3.49,
    "label": "1 gal",
    "productName": "Kroger® 2% Reduced Fat Milk Gallon"
   },
   "mozzarella": {
    "size": 453.592,
-   "price": 3.79,
+   "price": 3.99,
    "label": "16 oz",
    "productName": "Kroger® Low-Moisture Part Skim Mozzarella Shredded Cheese"
   },
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 453.592,
-   "price": 3.39,
-   "label": "4 sticks / 16 oz",
-   "productName": "Kroger® Salted Butter Sticks"
+   "size": 1814.368,
+   "price": 9.99,
+   "label": "4 ct / 16 oz",
+   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -482,10 +482,10 @@
    "productName": "Kroger® Garbanzo Beans"
   },
   "black-beans-can": {
-   "size": 439.41724999999997,
-   "price": 1,
-   "label": "15.5 oz",
-   "productName": "Kroger® Black Beans"
+   "size": 1757.6689999999999,
+   "price": 3.99,
+   "label": "4 ct / 15.5 oz",
+   "productName": "Kroger® Black Beans BIG DEAL!"
   },
   "kidney-beans-can": {
    "size": 439.41724999999997,
@@ -584,10 +584,10 @@
    "productName": "Kroger® Salted Whole Cashews x 2"
   },
   "almonds": {
-   "size": 907.184,
-   "price": 15.29,
-   "label": "32 oz",
-   "productName": "Kroger® Roasted Unsalted Almonds"
+   "size": 453.592,
+   "price": 7.99,
+   "label": "16 oz",
+   "productName": "Simple Truth® Raw Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -749,7 +749,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
+   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -771,7 +771,7 @@
   },
   "celery": {
    "size": 450,
-   "price": 1.49,
+   "price": 1.59,
    "label": "1 ct",
    "productName": "Sleeved Celery"
   },
@@ -933,7 +933,7 @@
   },
   "sweet-chili": {
    "size": 588.252125,
-   "price": 4.99,
+   "price": 5.29,
    "label": "20.75 oz",
    "productName": "Panda Express® Sweet Chili Sauce"
   },
