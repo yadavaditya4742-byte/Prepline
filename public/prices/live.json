@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-10T00:12:31.716Z",
+ "fetchedAt": "2026-12-12T02:36:03.054Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -62,10 +62,10 @@
    "productName": "Cilantro"
   },
   "mint": {
-   "size": 549.9802999999999,
-   "price": 7.99,
-   "label": "19.4 oz",
-   "productName": "Brach's Holiday Soft Peppermint Candy Tub, Individually Wrapped Mints, 19.4 oz, 110 Pieces"
+   "size": 1273.743035,
+   "price": 17.99,
+   "label": "44.93 oz",
+   "productName": "Life Savers Wint-O-Green Breath Mint Bulk Hard Candy Party Size Bag"
   },
   "curry-leaves": {
    "size": 283.495,
@@ -128,10 +128,10 @@
    "productName": "Kroger® Frozen Cauliflower"
   },
   "broccoli": {
-   "size": 340.19399999999996,
-   "price": 1.59,
-   "label": "12 oz",
-   "productName": "Kroger® Frozen Broccoli Florets"
+   "size": 1474.174,
+   "price": 6.29,
+   "label": "52 oz",
+   "productName": "Kroger® Frozen Broccoli Florets BIG DEAL!"
   },
   "bell-pepper": {
    "size": 130.40769999999998,
@@ -206,10 +206,10 @@
    "productName": "Heritage Farm® Boneless Skinless Chicken Breasts"
   },
   "chicken-thigh": {
-   "size": 453.592,
-   "price": 3.99,
-   "label": "per lb",
-   "productName": "Heritage Farm® Boneless Skinless Chicken Thighs"
+   "size": 1360.7759999999998,
+   "price": 10.99,
+   "label": "3 lb",
+   "productName": "Kroger® Frozen Raw Boneless Skinless Chicken Thighs"
   },
   "ground-turkey": {
    "size": 1360.7759999999998,
@@ -266,10 +266,10 @@
    "productName": "Kroger® Fresh Natural Pork Tenderloin"
   },
   "sirloin": {
-   "size": 827.2384099999999,
-   "price": 15,
-   "label": "2 ct / 14.59 oz",
-   "productName": "Kroger® Bacon Wrapped Petite Beef Sirloin Steak"
+   "size": 453.592,
+   "price": 10.49,
+   "label": "per lb",
+   "productName": "Beef Choice Sirloin Tip Steak Thin Cut Family Pack"
   },
   "egg": {
    "size": 12,
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 1814.368,
-   "price": 9.99,
-   "label": "4 ct / 16 oz",
-   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
+   "size": 453.592,
+   "price": 3.39,
+   "label": "4 sticks / 16 oz",
+   "productName": "Kroger® Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -482,10 +482,10 @@
    "productName": "Kroger® Garbanzo Beans"
   },
   "black-beans-can": {
-   "size": 1757.6689999999999,
-   "price": 3.99,
-   "label": "4 ct / 15.5 oz",
-   "productName": "Kroger® Black Beans BIG DEAL!"
+   "size": 439.41724999999997,
+   "price": 1,
+   "label": "15.5 oz",
+   "productName": "Kroger® Black Beans"
   },
   "kidney-beans-can": {
    "size": 439.41724999999997,
@@ -584,10 +584,10 @@
    "productName": "Kroger® Salted Whole Cashews x 2"
   },
   "almonds": {
-   "size": 453.592,
-   "price": 7.99,
-   "label": "16 oz",
-   "productName": "Simple Truth® Raw Almonds"
+   "size": 907.184,
+   "price": 15.29,
+   "label": "32 oz",
+   "productName": "Kroger® Roasted Unsalted Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -749,7 +749,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
+   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -761,7 +761,7 @@
    "size": 1479.8439,
    "price": 7.99,
    "label": "52.2 oz",
-   "productName": "Birds Eye Asian Style Stir Fry Vegetables Frozen Vegetables"
+   "productName": "Birds Eye Teriyaki Frozen Stir Fry Veggies and Sauce Frozen Vegetables"
   },
   "butternut": {
    "size": 453.592,
