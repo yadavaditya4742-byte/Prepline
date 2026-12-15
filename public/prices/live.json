@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-14T01:03:36.201Z",
+ "fetchedAt": "2026-12-15T10:54:29.489Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -266,10 +266,10 @@
    "productName": "Kroger® Fresh Natural Pork Tenderloin"
   },
   "sirloin": {
-   "size": 453.592,
-   "price": 10.49,
-   "label": "per lb",
-   "productName": "Beef Choice Sirloin Tip Steak Thin Cut Family Pack"
+   "size": 827.2384099999999,
+   "price": 15,
+   "label": "2 ct / 14.59 oz",
+   "productName": "Kroger® Bacon Wrapped Petite Beef Sirloin Steak"
   },
   "egg": {
    "size": 12,
@@ -293,7 +293,7 @@
    "size": 907.184,
    "price": 2.99,
    "label": "32 oz",
-   "productName": "WHOLE MILK PLAIN YOGURT - KROGER - 32 OZ"
+   "productName": "Whole Milk Plain Yogurt - Kroger - 32 Oz"
   },
   "cottage-cheese": {
    "size": 680.3879999999999,
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 1814.368,
-   "price": 9.99,
-   "label": "4 ct / 16 oz",
-   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
+   "size": 453.592,
+   "price": 3.39,
+   "label": "4 sticks / 16 oz",
+   "productName": "Kroger® Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -506,10 +506,10 @@
    "productName": "Kroger Crushed Tomatoes in Puree"
   },
   "tomato-paste": {
-   "size": 793.786,
-   "price": 3.19,
-   "label": "28 oz",
-   "productName": "Pastene® Tomato Puree"
+   "size": 340.19399999999996,
+   "price": 1.49,
+   "label": "12 oz",
+   "productName": "Kroger® Tomato Paste"
   },
   "coconut-milk": {
    "size": 399.24225,
@@ -524,9 +524,9 @@
    "productName": "Kroger® Wild Caught Chunk Light Tuna in Water"
   },
   "marinara": {
-   "size": 1219.0285,
-   "price": 3.29,
-   "label": "43 oz",
+   "size": 680.3879999999999,
+   "price": 2.19,
+   "label": "24 oz",
    "productName": "Kroger® Marinara Pasta Sauce"
   },
   "salsa": {
@@ -536,10 +536,10 @@
    "productName": "Kroger® Mild Traditional Salsa"
   },
   "peanut-butter": {
-   "size": 1133.98,
-   "price": 4.99,
-   "label": "40 oz",
-   "productName": "Kroger® Creamy Peanut Butter"
+   "size": 1814.368,
+   "price": 6.49,
+   "label": "64 oz",
+   "productName": "Kroger® Peanut Butter Creamy BIG Deal!"
   },
   "tahini": {
    "size": 453.592,
@@ -584,10 +584,10 @@
    "productName": "Kroger® Salted Whole Cashews x 2"
   },
   "almonds": {
-   "size": 907.184,
-   "price": 15.29,
-   "label": "32 oz",
-   "productName": "Kroger® Roasted Sea Salted Almonds"
+   "size": 453.592,
+   "price": 7.99,
+   "label": "16 oz",
+   "productName": "Simple Truth® Raw Almonds"
   },
   "hemp-hearts": {
    "size": 226.796,
@@ -666,6 +666,12 @@
    "price": 5.79,
    "label": "3 oz",
    "productName": "Spice Islands Garam Masala Seasoning"
+  },
+  "sambar-powder": {
+   "size": 229.63094999999998,
+   "price": 2.49,
+   "label": "8.1 oz",
+   "productName": "Kroger® Baking Powder"
   },
   "paprika": {
    "size": 49.611625,
@@ -749,7 +755,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
+   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -761,7 +767,7 @@
    "size": 1479.8439,
    "price": 7.99,
    "label": "52.2 oz",
-   "productName": "Birds Eye Teriyaki Frozen Stir Fry Veggies and Sauce Frozen Vegetables"
+   "productName": "Birds Eye Asian Style Stir Fry Vegetables Frozen Vegetables"
   },
   "butternut": {
    "size": 453.592,
