@@ -1,12 +1,76 @@
 {
  "source": "U.S. Bureau of Labor Statistics, Average Price Data",
- "fetchedAt": "2026-12-15T10:51:33.368Z",
- "period": "",
+ "fetchedAt": "2026-12-16T04:23:41.688Z",
+ "period": "November 2026",
  "regions": {
-  "northeast": 1,
-  "midwest": 1,
-  "south": 1,
-  "west": 1
+  "northeast": 1.083,
+  "midwest": 1.008,
+  "south": 0.969,
+  "west": 0.996
  },
- "items": {}
+ "items": {
+  "chicken": {
+   "northeast": 2.212,
+   "us": 2.014,
+   "midwest": 2.118,
+   "south": 1.892,
+   "west": 2.074
+  },
+  "ground-beef": {
+   "northeast": 6.696,
+   "us": 6.761,
+   "midwest": 6.576,
+   "south": 6.296,
+   "west": 7.337
+  },
+  "bread": {
+   "northeast": 1.921,
+   "us": 1.875,
+   "midwest": 1.658,
+   "south": 1.765,
+   "west": 2.225
+  },
+  "bananas": {
+   "northeast": 0.685,
+   "us": 0.645,
+   "midwest": 0.605,
+   "south": 0.597,
+   "west": 0.723
+  },
+  "tomatoes": {
+   "northeast": 3.345,
+   "us": 2.532,
+   "midwest": 2.336,
+   "south": 2.32,
+   "west": 1.622
+  },
+  "potatoes": {
+   "northeast": 0.989,
+   "us": 0.957,
+   "midwest": 0.846,
+   "south": 0.982,
+   "west": 1.006
+  },
+  "eggs": {
+   "midwest": 3.626,
+   "us": 2.301,
+   "south": 2.383
+  },
+  "cheddar": {
+   "midwest": 5.673,
+   "us": 5.783,
+   "south": 5.429,
+   "west": 6.51
+  },
+  "milk": {
+   "south": 3.944,
+   "us": 4.187,
+   "west": 4.546
+  },
+  "rice": {
+   "south": 1.241,
+   "us": 1.115,
+   "west": 0.879
+  }
+ }
 }
