@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-17T15:54:57.431Z",
+ "fetchedAt": "2026-12-18T15:52:19.305Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -332,10 +332,10 @@
    "productName": "Kroger® Sharp Cheddar Shredded Cheese Family Size"
   },
   "butter": {
-   "size": 453.592,
-   "price": 3.39,
-   "label": "4 sticks / 16 oz",
-   "productName": "Kroger® Salted Butter Sticks"
+   "size": 1814.368,
+   "price": 9.99,
+   "label": "4 ct / 16 oz",
+   "productName": "Kerrygold Grass-Fed Pure Irish Salted Butter Sticks"
   },
   "ghee": {
    "size": 396.893,
@@ -419,7 +419,7 @@
    "size": 226.796,
    "price": 2.99,
    "label": "8 oz",
-   "productName": "Simple Truth® Gluten Free Organic Chickpea Penne Pasta"
+   "productName": "Simple Truth® Protein Gluten Free Organic Chickpea Fusilli Pasta"
   },
   "couscous": {
    "size": 751.26175,
@@ -755,7 +755,7 @@
    "size": 340.19399999999996,
    "price": 2.59,
    "label": "12 oz",
-   "productName": "Simple Truth Organic® Steamable Riced Cauliflower"
+   "productName": "Kroger® Recipe Beginnings® Frozen Cauliflower Rice"
   },
   "frozen-broccoli": {
    "size": 1474.174,
@@ -767,7 +767,7 @@
    "size": 1479.8439,
    "price": 7.99,
    "label": "52.2 oz",
-   "productName": "Birds Eye Teriyaki Frozen Stir Fry Veggies and Sauce Frozen Vegetables"
+   "productName": "Birds Eye Asian Style Stir Fry Vegetables Frozen Vegetables"
   },
   "butternut": {
    "size": 453.592,
@@ -782,10 +782,10 @@
    "productName": "Sleeved Celery"
   },
   "basil": {
-   "size": 907.184,
-   "price": 9.49,
-   "label": "32 oz",
-   "productName": "Michaels of Brooklyn® Fresh Tomato & Basil Sauce"
+   "size": 340.19399999999996,
+   "price": 4.99,
+   "label": "12 oz",
+   "productName": "Fresh Cravings® Classic Bruschetta Tomato Basil Dip and Spread"
   },
   "flank-steak": {
    "size": 453.592,
