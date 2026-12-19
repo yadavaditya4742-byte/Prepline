@@ -3,7 +3,7 @@
  "reference": true,
  "region": "south",
  "source": "Kroger Products API",
- "fetchedAt": "2026-12-18T15:52:19.305Z",
+ "fetchedAt": "2026-12-19T15:10:27.089Z",
  "locationId": "01100695",
  "locationName": "KROGER · Kroger - Ponce (market reference — no Kroger store near you)",
  "prices": {
@@ -273,9 +273,9 @@
   },
   "egg": {
    "size": 12,
-   "price": 6.79,
+   "price": 6.49,
    "label": "12 ct",
-   "productName": "Pete & Gerry's Free Range Organic Large Brown Eggs 12 Ct"
+   "productName": "Nellie's Free Range Large Brown Eggs 12 Ct"
   },
   "paneer": {
    "size": 623.689,
@@ -482,10 +482,10 @@
    "productName": "Kroger® Garbanzo Beans"
   },
   "black-beans-can": {
-   "size": 439.41724999999997,
-   "price": 1,
-   "label": "15.5 oz",
-   "productName": "Kroger® Black Beans"
+   "size": 1757.6689999999999,
+   "price": 3.99,
+   "label": "4 ct / 15.5 oz",
+   "productName": "Kroger® Black Beans BIG DEAL!"
   },
   "kidney-beans-can": {
    "size": 439.41724999999997,
@@ -573,9 +573,9 @@
   },
   "peanuts": {
    "size": 453.592,
-   "price": 2.49,
+   "price": 2.69,
    "label": "16 oz",
-   "productName": "Kroger® Shelled Salted Roasted Peanuts"
+   "productName": "Kroger® Dry Roasted Lightly Salted Peanuts"
   },
   "cashews": {
    "size": 1814.368,
@@ -614,10 +614,10 @@
    "productName": "Kroger® Extra Virgin Olive Oil"
   },
   "oil": {
-   "size": 3785.41,
-   "price": 10.99,
-   "label": "1 gal",
-   "productName": "Kroger® 100% Pure Canola Oil"
+   "size": 7570.82,
+   "price": 19.78,
+   "label": "2x 1 gal",
+   "productName": "Kroger® 100% Pure Canola Oil x 2"
   },
   "sesame-oil": {
    "size": 375.58344999999997,
